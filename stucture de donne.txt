@@ -1,0 +1,53 @@
+Fonction sommeDistincts(ensemble1 , ensemble2) 
+     somme = 0
+
+     //Ajouter les éléments de ensemble1 absents de esemble2
+     Pour CHAQUE elem Dans ensemble1 Faire
+        Si elem NON DANS ensemble2 Alors
+            somme = somme + elem
+        FIN Si
+     FIN POUR 
+
+     
+    retourne
+    //Ajouter les éléments de ensemble2 absents de esemble1
+    Pour CHAQUE elem Dans ensemble2 Faire
+        Si elem NON DANS ensemble1 Alors
+            somme = somme + elem
+        FIN Si
+     FIN POUR 
+    
+     RETOURNER somme 
+FIN FONCTION 
+
+
+//Exemple 
+esemble1 = [3 , 1 , 7 , 9 ]
+esemble2 = [2 , 4 , 1 , 9 , 3]
+Afficher sommeDistincts(ensemble1 , ensemble2) // Résultat : 13 (7+2+4)
+
+
+
+FONCTION dot_product (v1 , v2)
+     ps = 0
+     POUR i = 0 A longueur (v1) - 1 FAIRE
+          ps = ps +  (v1[i] * v2[i] )
+    FIN POUR 
+    RETOURNER ps 
+FIN FONCTION
+
+// Vérification de l'orthogonalité pour n paires 
+n = 2 // Exemple avec 2 paires 
+vecteurs = [[[1, 0], [0, 1]], [[2, 3], [4, 6]]] // 2 paires de vecteurs 
+
+POUR i = 0 A n - 1  FAIRE 
+     v1 = vecteurs[i][0]
+     v2 = vecteurs[i][1]`
+     SI dot_product(v1, v2) == 0 ALORS 
+         AFFICHER "orthogonaux"
+    SINON 
+        AFFICHER "Non ortogonaux"
+   FIN SI
+
+
+FIN POUR

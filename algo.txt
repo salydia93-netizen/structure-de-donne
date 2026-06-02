@@ -1,0 +1,60 @@
+//ecrire un algorithme qui demande de deux nombre et affiche leur somme
+
+algorithme : calculer_somme
+variables : nbre1 , nbre2 , somme : entier 
+Debut 
+Ecrire (" saisir un nombre")
+lire (nbre1)
+Ecrire (" saisir un autre nombre")
+lire (nbre2)
+
+somme := nbre1 + nbre2
+
+Ecrire (" la somme est de : , " somme)
+
+
+//Ecrire un algorithme qui demande un nombre et affiche s'il est positif ou negatif 
+algorithme : positif_ou_Negatif
+variables : N: entier
+
+Debut
+Ecrire("entrer un nombre")
+lire(N)
+
+Si (N>=0) Alors
+Ecrire("le nombre est positif")
+
+Sinon
+Ecrire("le nombre est negatif")
+
+    
+Finsi
+
+Fin
+
+//Afficher les nombre de 1 a 10 avec une boucble pour
+
+algorithme: affichage _nombre
+variables : I : entier 
+Debut
+
+Pour (i allant de 1 à 10) Faire
+    
+FinFaire
+
+
+Fin
+//Afficher les nombre de 1 à 5 avec une boucle tantque
+
+algorithme: affichage _nombre
+variables : J : entier 
+Debut
+
+J<-1
+Tant que (J <= 5) Faire
+    Ecrire (J)
+    J <- J + 1
+    
+FinFaire
+Fin
+
